@@ -1,8 +1,10 @@
 
 body {
+  font-family: "Hanken Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
   background-color: #23282b;
   color: white;
 }
+
 
 .terms {
   max-width: 790px;

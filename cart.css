@@ -149,3 +149,13 @@ body {
     margin-top: 45px;
   }
 }
+
+/* button hover */
+a.checkout {
+  transition: background-color 0.2s, color 0.2s;
+}
+
+a.checkout:hover {
+  background-color: #222a2d;
+  color: white;
+}

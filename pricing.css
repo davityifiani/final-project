@@ -1,23 +1,48 @@
 
 body {
+  font-family: "Hanken Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
   background-color: #23282b;
   color: white;
 }
 
-.menu .current {
-  text-decoration: underline;
+/* soft shade behind the header so the logo and menu stay readable */
+header.navbar {
+  padding-top: 20px;
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0));
+}
+
+h1,
+h2 {
+  font-weight: 700;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-right: 14px;
+}
+
+.menu a {
+  font-size: 14px;
+}
+
+@media (max-width: 767.98px) {
+  .account {
+    display: none;
+  }
 }
 
 .intro {
   text-align: center;
-  padding: 110px 25px 50px 25px;
+  padding: 120px 25px 58px 25px;
 }
 
 .intro h1 {
   font-size: 80px;
   line-height: 1;
-  letter-spacing: -3px;
-  margin-bottom: 25px;
+  letter-spacing: -3.6px;
+  margin-bottom: 18px;
 }
 
 .intro p {
@@ -41,15 +66,16 @@ body {
 .plan h2 {
   font-size: 14px;
   text-transform: uppercase;
-  margin-bottom: 15px;
+  letter-spacing: 0;
+  margin-bottom: 25px;
 }
 
 .price {
   display: flex;
   justify-content: center;
-  font-size: 85px;
+  font-size: 80px;
   line-height: 1;
-  letter-spacing: -3px;
+  letter-spacing: -2px;
 }
 
 .dollar {
@@ -61,13 +87,14 @@ body {
 
 .every {
   font-size: 12px;
-  margin: 12px 0 15px 0;
+  margin: 2px 0 8px 0;
 }
 
 .about {
-  font-size: 14px;
-  line-height: 1.4;
-  margin-bottom: 30px;
+  font-size: 13px;
+  letter-spacing: -0.1px;
+  line-height: 1.5;
+  margin-bottom: 27px;
 }
 
 .tag {
@@ -86,8 +113,12 @@ body {
   display: block;
   width: 67%;
   margin: 0 auto 24px auto;
-  padding: 14px 0;
+  padding: 13px 0;
   font-size: 15px;
+  font-weight: 700;
+  line-height: 1.15;
+  border: 1px solid transparent;
+  border-radius: 0;
   text-decoration: none;
 }
 
@@ -97,7 +128,7 @@ body {
 }
 
 .buy {
-  border: 1px solid white;
+  border-color: white;
   color: white;
   margin-bottom: 0;
 }
@@ -150,4 +181,19 @@ body {
   .btn {
     width: 90%;
   }
+}
+
+/* button hover */
+a.btn {
+  transition: background-color 0.2s, color 0.2s;
+}
+
+a.btn.cart:hover {
+  background-color: white;
+  color: #222a2d;
+}
+
+a.btn.buy:hover {
+  background-color: white;
+  color: #222a2d;
 }

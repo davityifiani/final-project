@@ -4,19 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Accessibility Statement</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,600;0,700;0,800;1,600;1,700&display=swap">
   <link rel="stylesheet" href="header.css">
   <link rel="stylesheet" href="accessibility.css">
   <link rel="stylesheet" href="footer.css">
-</head>
-<body>
 
-<header>
+</head>
+<body class="legal">
+
+<header class="navbar navbar-expand-md navbar-light">
   <a class="logo" href="index.html"> <img src="https://static.wixstatic.com/shapes/c837a6_ee23d587788043aeba07817c179be5a7.svg" alt="Forza Harmonia Logo"></a>
-  <div class="menu">
-    <a href="about.html">ABOUT</a>
-    <a href="programs.html">PROGRAMS</a>
-    <a href="pricing.html">PLANS & PRICING</a>
-    <a href="contact.html">CONTACT</a>
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse menu" id="mainMenu">
+    <div class="navbar-nav ml-auto">
+      <a class="login" href="#" aria-label="Log in"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4.5" fill="currentColor"/><path d="M3.5 21c0-4.4 3.8-7 8.5-7s8.5 2.6 8.5 7z" fill="currentColor"/></svg></a>
+      <a href="about.html">ABOUT</a>
+      <a href="programs.html">PROGRAMS</a>
+      <a href="pricing.html">PLANS & PRICING</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
   </div>
 </header>
 
@@ -25,7 +38,7 @@
   <div class="note">
     <p>The purpose of the following template is to assist you in writing your accessibility statement. Please note that you are responsible for ensuring that your site&rsquo;s statement meets the requirements of the local law in your area or region.</p>
     <p>*Note: This page currently has several sections. Once you complete editing the Accessibility Statement below, you need to delete this section.</p>
-    <p>To learn more about this, check out our article <a href="#">Accessibility: Adding an Accessibility Statement to Your Site</a>&rdquo;.</p>
+    <p>To learn more about this, check out our article &ldquo;<a href="#">Accessibility: Adding an Accessibility Statement to Your Site</a>&rdquo;.</p>
   </div>
 
   <div class="statement">
@@ -33,8 +46,8 @@
     <h1>Accessibility Statement</h1>
 
     <div class="section">
-      <p class="narrow">This statement was last updated on [enter relevant date].</p>
-      <p class="narrow">We at [enter organization / business name] are working to make our site [enter site name and address] accessible to people with disabilities.</p>
+      <p class="narrow">This statement was last updated on <em>[enter relevant date]</em>.</p>
+      <p class="narrow">We at <em>[enter organization / business name]</em> are working to make our site <em>[enter site name and address]</em> accessible to people with disabilities.</p>
     </div>
 
     <div class="section">
@@ -44,12 +57,12 @@
 
     <div class="section">
       <h2>Accessibility Adjustments on This Site</h2>
-      <p>We have adapted this site in accordance with WCAG [2.0 / 2.1 / 2.2 - select relevant option] guidelines, and have made the site accessible to the level of [A / AA / AAA - select relevant option]. This site&rsquo;s contents have been adapted to work with assistive technologies, such as screen readers and keyboard use. As part of this effort, we have also [remove irrelevant information]:</p>
+      <p>We have adapted this site in accordance with WCAG <em>[2.0 / 2.1 / 2.2 - select relevant option]</em> guidelines, and have made the site accessible to the level of <em>[A / AA / AAA - select relevant option]</em>. This site&rsquo;s contents have been adapted to work with assistive technologies, such as screen readers and keyboard use. As part of this effort, we have also <em>[remove irrelevant information]</em>:</p>
       <ul>
         <li>Used the Accessibility Wizard to find and fix potential accessibility issues</li>
         <li>Set the language of the site</li>
-        <li>Set the content order of the sites pages</li>
-        <li>Defined clear heading structures on all of the sites pages</li>
+        <li>Set the content order of the site&rsquo;s pages</li>
+        <li>Defined clear heading structures on all of the site&rsquo;s pages</li>
         <li>Added alternative text to images</li>
         <li>Implemented color combinations that meet the required color contrast</li>
         <li>Reduced the use of motion on the site</li>
@@ -58,23 +71,23 @@
     </div>
 
     <div class="section">
-      <h2>Declaration of Partial Compliance With the Standard Due to Third-Party Content [only add if relevant]</h2>
-      <p>The accessibility of certain pages on the site depend on contents that do not belong to the organization, and instead belong to [enter relevant third-party name]. The following pages are affected by this: [list the URLs of the pages]. We therefore declare partial compliance with the standard for these pages.</p>
+      <h2>Declaration of Partial Compliance With the Standard Due to Third-Party Content <em>[only add if relevant]</em></h2>
+      <p>The accessibility of certain pages on the site depend on contents that do not belong to the organization, and instead belong to <em>[enter relevant third-party name]</em>. The following pages are affected by this: <em>[list the URLs of the pages]</em>. We therefore declare partial compliance with the standard for these pages.</p>
     </div>
 
     <div class="section">
-      <h2>Accessibility Arrangements in the Organization [only add if relevant]</h2>
-      <p>[Enter a description of the accessibility arrangements in the physical offices / branches of your site&rsquo;s organization or business. The description can include all current accessibility arrangements - starting from the beginning of the service (e.g., the parking lot and / or public transportation stations) to the end (such as the service desk, restaurant table, classroom etc.). It is also required to specify any additional accessibility arrangements, such as disabled services and their location, and accessibility accessories (e.g. in audio inductions and elevators) available for use]</p>
+      <h2>Accessibility Arrangements in the Organization <em>[only add if relevant]</em></h2>
+      <p><em>[Enter a description of the accessibility arrangements in the physical offices / branches of your site&rsquo;s organization or business. The description can include all current accessibility arrangements - starting from the beginning of the service (e.g., the parking lot and / or public transportation stations) to the end (such as the service desk, restaurant table, classroom etc.). It is also required to specify any additional accessibility arrangements, such as disabled services and their location, and accessibility accessories (e.g. in audio inductions and elevators) available for use]</em></p>
     </div>
 
     <div class="section">
       <h2>Requests, Issues, and Suggestions</h2>
       <p>If you find an accessibility issue on the site, or if you require further assistance, you are welcome to contact us through the organization&rsquo;s accessibility coordinator:</p>
       <ul>
-        <li>[Name of the accessibility coordinator]</li>
-        <li>[Telephone number of the accessibility coordinator]</li>
-        <li>[Email address of the accessibility coordinator]</li>
-        <li>[Enter any additional contact details if relevant / available]</li>
+        <li><em>[Name of the accessibility coordinator]</em></li>
+        <li><em>[Telephone number of the accessibility coordinator]</em></li>
+        <li><em>[Email address of the accessibility coordinator]</em></li>
+        <li><em>[Enter any additional contact details if relevant / available]</em></li>
       </ul>
     </div>
 
@@ -97,8 +110,16 @@
       <a href="refund.html">Refund Policy</a>
     </div>
   </div>
-  <p class="copyright">2035 by Forza Harmonia. Powered and secured by Wix</p>
+  <p class="copyright">&copy; 2035 by Forza Harmonia. Powered and secured by <a href="https://www.wix.com" target="_blank" rel="noopener">Wix</a></p>
 </footer>
 
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+<script>
+  $('#mainMenu').on('show.bs.collapse', function () { $('header').addClass('menu-open'); })
+                .on('hide.bs.collapse', function () { $('header').removeClass('menu-open'); });
+</script>
 </body>
 </html>

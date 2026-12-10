@@ -1,4 +1,9 @@
 
+
+body {
+  font-family: "Hanken Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
 .menu .current {
   text-decoration: underline;
 }
@@ -118,4 +123,14 @@
   .program img {
     height: 300px;
   }
+}
+
+/* button hover */
+a.btn {
+  transition: background-color 0.2s, color 0.2s;
+}
+
+a.btn:hover {
+  background-color: #f5ee45;
+  color: #222a2d;
 }

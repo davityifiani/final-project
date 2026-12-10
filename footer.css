@@ -42,6 +42,12 @@ footer {
   align-content: start;
 }
 
+.footer-links a,
+.copyright a {
+  text-decoration: underline;
+  font-weight: 700;
+}
+
 .footer-links a {
   white-space: nowrap;    
 }

@@ -1,4 +1,8 @@
 
+body {
+  font-family: "Hanken Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
 .btn {
   display: inline-block;
   padding: 12px 22px;
@@ -358,4 +362,25 @@
   .hero-right {
     bottom: 40px;
   }
+}
+
+/* button hover */
+a.btn,
+a.btn:hover {
+  transition: background-color 0.2s, color 0.2s;
+}
+
+a.btn-dark:hover {
+  background-color: #f5ee45;
+  color: #222a2d;
+}
+
+a.btn-yellow:hover {
+  background-color: #222a2d;
+  color: white;
+}
+
+a.btn-outline:hover {
+  background-color: #222a2d;
+  color: white;
 }

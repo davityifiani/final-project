@@ -1,11 +1,13 @@
+
 body {
+  font-family: "Hanken Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
   background-color: #23282b;
   color: white;
 }
 
 .refund {
   max-width: 790px;
-  padding: 145px 25px 140px 54px;
+  padding: 80px 25px 140px 54px;
 }
 
 .refund h1 {
